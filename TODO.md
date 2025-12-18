@@ -1,0 +1,2 @@
+- [x] Execute main.py to retrain the model and update pickle files with current sklearn version
+- [x] Verify the fix by running the Streamlit app and checking for absence of version warnings
